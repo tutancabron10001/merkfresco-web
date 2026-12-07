@@ -1,0 +1,8 @@
+# Fotos originales del local (WhatsApp) y el logo original: solo se publican las versiones de img/web, img/logo y img/productos
+img/WhatsApp*
+img/logo-original.png
+# Notas y capturas de diseño
+.taste-skill/
+# La fachada muestra el toldo con «domicilio gratis»: no se publica
+img/web/fachada*
+img/web/entrada-ofertas*

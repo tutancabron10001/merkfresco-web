@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Precios de frutas, verduras y mercado | Merkfresco, Cervantes (Kennedy)</title>
+<meta name="description" content="Lista de precios de Merkfresco, el fruver del barrio Cervantes en Kennedy (Bogotá): {{TOTAL}} de {{LINEAS_TEXTO}}, del {{FECHA}}. Pedidos a domicilio desde la tienda en línea.">
+<meta name="theme-color" content="#0E120F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Merkfresco">
+<meta property="og:title" content="Precios de Merkfresco, fruver en Cervantes, Kennedy">
+<meta property="og:description" content="{{TOTAL}} con su precio, por líneas. Pedidos a domicilio, sin pedido mínimo.">
+<meta property="og:image" content="img/web/og-merkfresco.jpg">
+<link rel="icon" href="img/web/icono.png" type="image/png">
+<link rel="apple-touch-icon" href="img/web/icono.png">
+<link rel="preload" href="fuentes/Panchang-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/Switzer-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var forzar=/[?&]intro\b/.test(location.search),visto=localStorage.getItem('mf-intro-logo');if((forzar||!visto)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-logo','con-intro');localStorage.setItem('mf-intro-logo','1');}}catch(e){}})();</script>
+</head>
+<body class="pagina-precios">
+<!-- Entrada del logo, solo la primera visita (js/logo.js): las letras arman el logo en el centro y el logo baja a la barra. -->
+<div class="intro">
+  <div class="intro__logo" aria-hidden="true">
+    <img class="pieza pieza--letra" src="img/logo/l01-m.webp" width="209" height="193" alt="" style="--n:0;--r:-14deg;--x:0.148%;--y:16.398%;--w:15.481%;--h:51.882%">
+    <img class="pieza pieza--letra" src="img/logo/l02-e.webp" width="151" height="179" alt="" style="--n:1;--r:10deg;--x:12.889%;--y:9.946%;--w:11.185%;--h:48.118%">
+    <img class="pieza pieza--letra" src="img/logo/l03-r.webp" width="152" height="179" alt="" style="--n:2;--r:-8deg;--x:21.481%;--y:6.183%;--w:11.259%;--h:48.118%">
+    <img class="pieza pieza--letra" src="img/logo/l04-k.webp" width="152" height="186" alt="" style="--n:3;--r:16deg;--x:30.148%;--y:1.613%;--w:11.259%;--h:50%">
+    <img class="pieza pieza--letra" src="img/logo/l05-f.webp" width="128" height="180" alt="" style="--n:4;--r:-12deg;--x:40.444%;--y:0.538%;--w:9.481%;--h:48.387%">
+    <img class="pieza pieza--letra" src="img/logo/l06-r.webp" width="147" height="182" alt="" style="--n:5;--r:9deg;--x:50%;--y:1.075%;--w:10.889%;--h:48.925%">
+    <img class="pieza pieza--letra" src="img/logo/l07-e.webp" width="135" height="186" alt="" style="--n:6;--r:-16deg;--x:60.667%;--y:2.151%;--w:10%;--h:50%">
+    <img class="pieza pieza--letra" src="img/logo/l08-s.webp" width="149" height="181" alt="" style="--n:7;--r:12deg;--x:68.963%;--y:6.452%;--w:11.037%;--h:48.656%">
+    <img class="pieza pieza--letra" src="img/logo/l09-c.webp" width="152" height="174" alt="" style="--n:8;--r:-9deg;--x:78.667%;--y:13.441%;--w:11.259%;--h:46.774%">
+    <img class="pieza pieza--letra" src="img/logo/l10-o.webp" width="158" height="170" alt="" style="--n:9;--r:14deg;--x:88.074%;--y:21.774%;--w:11.704%;--h:45.699%">
+    <img class="pieza pieza--lema" src="img/logo/lema.webp" width="526" height="76" alt="" style="--x:28.222%;--y:49.194%;--w:38.963%;--h:20.43%">
+    <img class="pieza pieza--frutas" src="img/logo/frutas.webp" width="944" height="82" alt="" style="--x:13.556%;--y:77.419%;--w:69.926%;--h:22.043%">
+  </div>
+  <button class="boton intro__entrar" type="button" data-intro-entrar>Entrar</button>
+</div>
+<!-- Esta página la arma herramientas/importar-precios.mjs: los cambios van en herramientas/precios.plantilla.html. -->
+
+<a class="saltar" href="#lista">Saltar a la lista</a>
+
+<!-- Menú lateral: el botón queda fijo arriba a la derecha y abre el panel desde la derecha (js/menu.js) -->
+<button class="menu-boton" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false" data-menu-abrir>
+  <span class="menu-boton__icono" aria-hidden="true"><span></span><span></span><span></span></span>
+  <span class="menu-boton__texto">Menú</span>
+</button>
+<dialog class="menu" id="menu" aria-label="Menú de Merkfresco">
+  <div class="menu__panel">
+    <div class="menu__arriba">
+      <img class="menu__marca" src="img/web/logo.webp" width="700" height="192" alt="Merkfresco" loading="lazy">
+      <button class="menu__cerrar" type="button" aria-label="Cerrar el menú" data-menu-cerrar><span aria-hidden="true"></span></button>
+    </div>
+    <nav aria-label="Menú">
+      <ul class="menu__lista">
+        <li><a href="index.html#inicio" data-menu-ir>Video</a></li>
+        <li><a href="index.html#frutas" data-menu-ir>Frutas frescas</a></li>
+        <li><a href="precios.html" data-menu-ir>Precios</a></li>
+        <li><a href="index.html#local" data-menu-ir>Todo en un local</a></li>
+        <li><a href="index.html#por-que" data-menu-ir>Por qué elegirnos</a></li>
+        <li><a href="index.html#nosotros" data-menu-ir>Nosotros</a></li>
+        <li><a href="index.html#carnes" data-menu-ir>Merk Carnes</a></li>
+        <li><a href="index.html#domicilios" data-menu-ir>Domicilios</a></li>
+        <li><a href="index.html#preguntas" data-menu-ir>Preguntas</a></li>
+        <li><a href="index.html#visitanos" data-menu-ir>Visítanos</a></li>
+      </ul>
+    </nav>
+    <div class="menu__abajo">
+      <a class="boton menu__pedir" href="https://pedidos.logicapura.com/merkfresco-cervantes" rel="noopener">Pedir en línea</a>
+      <p class="menu__dato">Calle 26 Sur #73B-12, Cervantes, Kennedy<br>Lunes a domingo, 7:30 a. m. a 8:30 p. m.<br>Teléfono <a href="tel:+573144435235">314 443 5235</a></p>
+    </div>
+  </div>
+</dialog>
+
+
+<header class="barra barra--clara">
+  <a class="barra__marca" href="index.html" aria-label="Merkfresco, lo mejor para ti. Ir al inicio"><img class="marca__entera" src="img/web/logo.webp" width="700" height="192" alt=""></a>
+  <nav class="barra__nav" aria-label="Secciones">
+    <ul>
+      <li><a class="enlace" href="index.html#nosotros">Nosotros</a></li>
+      <li><a class="enlace" href="precios.html" aria-current="page">Precios</a></li>
+      <li><a class="enlace" href="index.html#carnes">Carnes</a></li>
+      <li><a class="enlace" href="index.html#domicilios">Domicilios</a></li>
+      <li class="solo-ancho"><a class="enlace" href="index.html#preguntas">Preguntas</a></li>
+    </ul>
+    <a class="boton boton--chico" href="https://pedidos.logicapura.com/merkfresco-cervantes" rel="noopener">Pedir en línea</a>
+  </nav>
+</header>
+
+<main>
+  <section class="lp-portada" aria-labelledby="titulo">
+    <h1 class="lp-titulo" id="titulo"><span class="renglon"><span data-linea style="--i:0">Precios</span></span></h1>
+    <div class="lp-portada__lado">
+      <p class="lp-portada__texto" data-carga style="--d:300ms">Lista de precios de Merkfresco: los {{TOTAL}} de la tienda en línea, por líneas. Precios del {{FECHA}}; en la tienda están los del día.</p>
+      <a class="boton" data-carga style="--d:380ms" href="https://pedidos.logicapura.com/merkfresco-cervantes" rel="noopener">Pedir en línea</a>
+    </div>
+    <figure class="lp-portada__foto" data-abre>
+      <img src="img/web/verduras-1600.webp" srcset="img/web/verduras-800.webp 800w, img/web/verduras-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 50vw" width="1600" height="1200" alt="Estante de verduras de Merkfresco" fetchpriority="high">
+    </figure>
+  </section>
+
+  <div class="lp-herramientas" id="lista">
+    <div class="lp-herramientas__dentro">
+      <nav class="lp-pestanas" aria-label="Líneas de productos">
+        {{PESTANAS}}
+      </nav>
+      <label class="lp-buscar">
+        <span class="sr-only">Buscar producto</span>
+        <input class="field" type="search" placeholder="Buscar: tomate, arroz, leche…" autocomplete="off" data-buscar-campo>
+      </label>
+    </div>
+    <p class="lp-cuenta" aria-live="polite" data-cuenta></p>
+  </div>
+
+  <div class="lp-lineas">
+    {{SECCIONES}}
+    <p class="lp-vacio" data-vacio hidden>No hay productos con ese nombre. Prueba con otra palabra.</p>
+  </div>
+
+  <section class="lp-cierre" aria-labelledby="cierre-titulo">
+    <figure class="lp-cierre__foto" data-reveal>
+      <img src="img/web/platanos-alto-800.webp" srcset="img/web/platanos-alto-800.webp 800w, img/web/platanos-alto-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" width="1127" height="1600" alt="Pasillo de plátanos y frutas de Merkfresco" loading="lazy">
+    </figure>
+    <div class="lp-cierre__cuerpo">
+      <h2 class="lp-cierre__titulo" id="cierre-titulo" data-reveal>Pide a domicilio</h2>
+      <p class="lp-cierre__texto" data-reveal style="--i:1">En la tienda en línea sumas los productos, escribes tu dirección y te lo llevamos, sin pedido mínimo.</p>
+      <a class="boton" data-reveal style="--i:2" href="https://pedidos.logicapura.com/merkfresco-cervantes" rel="noopener">Pedir en línea</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie__foto">
+    <img src="img/web/pinas-2-1600.webp" srcset="img/web/pinas-2-800.webp 800w, img/web/pinas-2-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" width="1600" height="1098" alt="Piñas golden en Merkfresco" loading="lazy">
+  </div>
+  <div class="pie__campo">
+    <img class="pie__marca" src="img/web/logo.webp" width="700" height="192" alt="Merkfresco" loading="lazy">
+    <nav aria-label="Menú del pie">
+      <ul class="pie__menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="precios.html">Precios</a></li>
+        <li><a href="index.html#carnes">Merk Carnes</a></li>
+        <li><a href="index.html#domicilios">Domicilios</a></li>
+        <li><a href="index.html#preguntas">Preguntas</a></li>
+        <li><a href="index.html#visitanos">Visítanos</a></li>
+      </ul>
+    </nav>
+    <div class="pie__datos">
+      <p><strong>Pedidos a domicilio</strong><a class="enlace-subrayado" href="https://pedidos.logicapura.com/merkfresco-cervantes" rel="noopener">Tienda en línea</a></p>
+      <p><strong>Teléfono</strong><a class="enlace-subrayado" href="tel:+573144435235">314 443 5235</a></p>
+      <p><strong>Dirección</strong>Calle 26 Sur #73B-12</p>
+      <p><strong>Horario</strong>Lunes a domingo, 7:30 a. m. a 8:30 p. m.</p>
+    </div>
+    <p class="pie__legal">© 2026 Merkfresco, barrio Cervantes, Bogotá. Lo mejor para ti.</p>
+  </div>
+</footer>
+
+<script src="js/logo.js" defer></script>
+<script src="js/menu.js" defer></script>
+<script src="js/precios.js" defer></script>
+</body>
+</html>
