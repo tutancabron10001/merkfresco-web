@@ -39,7 +39,7 @@
   const cartel = (p) => `<p class="cartel"><span class="cartel__unidad">${UNIDAD[p.u] ?? esc(p.u)}</span><span class="cartel__precio">${p.a ? `<s>${pesos(p.a)}</s> ` : ''}${pesos(p.p)}</span></p>`;
   const fila = (p, j) => {
     const img = p.i
-      ? `<img class="resultado__foto" src="${esc(foto(p))}" alt="" width="56" height="56" loading="lazy" decoding="async">`
+      ? `<img class="resultado__foto" src="${esc(foto(p))}" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/web/logo.webp';this.classList.add('resultado__foto--logo')">`
       : `<img class="resultado__foto resultado__foto--logo" src="img/web/logo.webp" alt="" width="56" height="56" loading="lazy" decoding="async">`;
     return `<li class="resultado" data-j="${j}">${img}<div class="resultado__texto"><p class="resultado__nombre">${esc(p.n)}</p><p class="resultado__detalle">${esc(detalle(p))}</p></div>${cartel(p)}</li>`;
   };

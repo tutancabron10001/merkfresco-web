@@ -98,7 +98,7 @@ const fila = (p, linea) => {
   const nombre = nombreBonito(p.nombre, linea.conMarcas);
   const detalle = detalleCorto(p);
   const foto = p.imagen
-    ? `<img class="lp-foto" src="${html(p.imagen)}" alt="" width="64" height="64" loading="lazy" decoding="async">`
+    ? `<img class="lp-foto" src="${html(p.imagen)}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/web/logo.webp';this.classList.add('lp-foto--logo')">`
     : `<img class="lp-foto lp-foto--logo" src="img/web/logo.webp" alt="" width="64" height="64" loading="lazy" decoding="async">`;
   const promo = p.en_promo && p.precio_normal > p.precio ? `<s>${pesos(p.precio_normal)}</s>` : '';
   return `<li class="lp-item" data-buscar="${html(sinTildes(nombre))}">${foto}<div class="lp-texto"><p class="lp-nombre">${html(nombre)}</p>${detalle ? `<p class="lp-detalle">${html(detalle)}</p>` : ''}</div><p class="lp-precio">${promo}${pesos(p.precio)}<span>/ ${html(p.unidad)}</span></p></li>`;

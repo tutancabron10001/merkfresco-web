@@ -197,7 +197,7 @@ html:not(.js) .solo-js { display: none !important; }
 .resultado { display: grid; grid-template-columns: 3.5rem 1fr auto; align-items: center; gap: 1rem; padding: 0.55rem 0.75rem; margin-inline: -0.75rem; transition: background-color var(--t-hover) ease; }
 .resultado.es-activo { background: var(--gris); }
 .resultado__foto { width: 3.5rem; height: 3.5rem; object-fit: contain; background: var(--blanco); }
-.resultado__foto--logo { padding: 0.4rem; opacity: 0.35; }
+.resultado__foto--logo { padding: 0.4rem; opacity: 0.55; }
 .resultado__nombre { font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem); font-weight: 500; line-height: 1.2; }
 .resultado__detalle { margin-top: 0.15rem; font-size: var(--step-small); line-height: 1.35; color: var(--tinta-suave); }
 
@@ -576,7 +576,7 @@ html:not(.js) .solo-js { display: none !important; }
 .lp-item { break-inside: avoid; display: grid; grid-template-columns: 4rem minmax(0, 1fr) auto; align-items: center; gap: 0.9rem; padding: 0.45rem 0.6rem 0.45rem 0.35rem; transition: background-color var(--t-hover) ease; }
 @media (hover: hover) and (pointer: fine) { .lp-item:hover { background: var(--gris); } }
 .lp-foto { width: 4rem; height: 4rem; object-fit: contain; background: var(--blanco); }
-.lp-foto--logo { opacity: 0.3; padding: 0.4rem; }
+.lp-foto--logo { opacity: 0.55; padding: 0.4rem; }
 .lp-nombre { font-weight: 500; line-height: 1.25; }
 .lp-detalle { margin-top: 0.15rem; font-size: 1rem; line-height: 1.4; color: var(--tinta-suave); }
 .lp-precio { font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
